@@ -1,0 +1,65 @@
+.upload-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.upload-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.upload-box input[type="file"] {
+  padding: 8px;
+}
+
+.upload-box button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.upload-box button:hover {
+  background-color: #0056b3;
+}
+
+.progress-section {
+  text-align: center;
+}
+
+.progress-bar {
+  background: #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 10px;
+  margin-bottom: 5px;
+}
+
+.progress-fill {
+  background: #4caf50;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.uploaded-section {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.uploaded-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
